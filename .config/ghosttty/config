@@ -1,0 +1,40 @@
+# Ghostty config — minimal tmux host
+
+# Font
+# font-family = OpenDyslexicM Nerd Font Mono
+font-family = ""
+font-size = 13
+font-thicken = true
+adjust-cell-height = -15%
+
+# Theme — dark to match your existing setup
+background = #1d1f20
+foreground = #ebdbb1
+
+# No window chrome — tmux handles everything
+#macos-titlebar-style = hidden
+#window-decoration = false
+
+# Shell
+shell-integration = bash
+command = /opt/homebrew/bin/bash
+
+# Performance
+#macos-non-native-fullscreen = true
+
+# Scrollback — tmux handles this, keep Ghostty's minimal
+#scrollback-limit = 0
+
+# Keyboard
+#macos-option-as-alt = true
+#keybind = shift+enter=text:\n
+
+# Cursor
+#cursor-style = block
+#cursor-style-blink = false
+
+# Window
+#window-padding-x = 4
+#window-padding-y = 4
+#window-padding-balance = true
+#confirm-close-surface = false
